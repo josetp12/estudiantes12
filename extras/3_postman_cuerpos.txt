@@ -1,0 +1,33 @@
+CUERPO 1 - POST http://localhost:8080/api/estudiantes
+{
+ "nombres": "Ana María",
+ "apellidos": "Torres Quispe",
+ "correo": "ana.torres@correo.edu.pe",
+ "carrera": "Ingeniería de Sistemas"
+}
+
+CUERPO 2 - POST http://localhost:8080/api/estudiantes
+{
+ "nombres": "Luis Alberto",
+ "apellidos": "Rojas Mamani",
+ "correo": "luis.rojas@correo.edu.pe",
+ "carrera": "Ingeniería de Software"
+}
+
+CUERPO 3 - PUT http://localhost:8080/api/estudiantes/1
+{
+ "nombres": "Ana María",
+ "apellidos": "Torres Quispe",
+ "correo": "ana.torres@correo.edu.pe",
+ "carrera": "Ciencias de la Computación"
+}
+
+ORDEN DE PRUEBAS:
+1 POST cuerpo 1 -> 201 (id 1)
+2 POST cuerpo 2 -> 201 (id 2)
+3 GET /api/estudiantes -> 200 (2 estudiantes)
+4 GET /api/estudiantes/1 -> 200
+5 GET /api/estudiantes/99 -> 404
+6 PUT /api/estudiantes/1 (cuerpo 3) -> 200
+7 DELETE /api/estudiantes/2 -> 204
+8 GET /api/estudiantes/2 -> 404
