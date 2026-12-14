@@ -1,6 +1,27 @@
+
+# Archivos de compilación
 target/
 build/
 *.class
+
+# Archivos de registro
 *.log
+logs/
+
+# Configuración de editores
 .vscode/
+.idea/
 nbproject/private/
+
+# Archivos de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
